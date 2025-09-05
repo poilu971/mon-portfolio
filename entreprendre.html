@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage | Portfolio MMI</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <style>
+        /* Styles spécifiques à la page de détail */
+        .project-detail {
+            padding: 12rem 7% 5rem;
+            background-color: #1c1b1b;
+            color: #ede5ce;
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            margin-bottom: 5rem;
+            text-align: center;
+        }
+        
+        .project-title {
+            font-family: 'Audiowide', sans-serif;
+            font-size: 4.5rem;
+            color: #4d5b88;
+            margin-bottom: 2rem;
+        }
+        
+        .project-tags {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+        
+        .project-tag {
+            padding: 0.8rem 1.8rem;
+            border: 2px solid #4d5b88;
+            border-radius: 2rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.4rem;
+            color: #ede5ce;
+            background: transparent;
+        }
+        
+        .project-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .project-section {
+            margin-bottom: 6rem;
+        }
+        
+        .section-title {
+            font-family: 'Audiowide', sans-serif;
+            font-size: 2.8rem;
+            color: #4d5b88;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid rgba(77, 91, 136, 0.3);
+        }
+        
+        .project-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.6rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-item {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 1.5rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 3rem;
+            color: #4d5b88;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.6rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .back-button:hover {
+            color: #ede5ce;
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 1rem;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.6);
+        }
+
+        .lightbox .close {
+            position: absolute;
+            top: 30px;
+            right: 40px;
+            color: #fff;
+            font-size: 4rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .lightbox .close:hover {
+            color: #bbb;
+        }
+        
+        @media (max-width: 768px) {
+            .project-title {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <a href="../index.html" class="logo">
+            <img src="assets/icons/logo-site 2.png" alt="Logo de votre portfolio">
+        </a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="../index.html#accueil">Accueil</a>
+            <a href="../index.html#projets">Projets</a>
+            <a href="../index.html#a-propos">À Propos</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Section Détail du Projet -->
+    <section class="project-detail">
+        <div class="project-content">
+            <a href="../index.html#projets" class="back-button">
+                <i class='bx bx-arrow-back'></i> Retour aux projets
+            </a>
+            
+            <div class="project-header">
+                <h1 class="project-title">SAE R3.16</h1>
+                
+                <div class="project-tags">
+                    <span class="project-tag">#Voyage</span>
+                    <span class="project-tag">#Evénement</span>
+                    <span class="project-tag">#Rencontre</span>
+                </div>
+            </div>
+            
+            <div class="project-section">
+                <h2 class="section-title">Contexte du Projet</h2>
+                <p class="project-text">
+                Le projet consistait à rendre concret l’organisation d’un voyage, en passant de l’idée initiale à sa planification détaillée. Il s’agissait de structurer toutes les étapes nécessaires pour préparer un voyage de manière réaliste et fonctionnelle.            </div>
+            
+            <div class="project-section">
+                <h2 class="section-title">Ma Contribution</h2>
+                <p class="project-text">
+                J’étais en charge de la partie administrative du projet, ce qui comprenait la gestion des documents, la coordination des démarches et l’organisation logistique. J’ai veillé à ce que toutes les étapes soient correctement planifiées et documentées pour assurer la bonne réalisation du projet.                </p>
+            </div>
+            
+            <div class="project-section">
+                <h2 class="section-title">Galerie du Projet</h2>
+                
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/image/entreprendre/canada1.jpg" alt="Maquette du projet - écran d'accueil">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/image/entreprendre/canada2.jpg" alt="Maquette du projet - écran de profil">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/image/entreprendre/canada3.jpg" alt="Maquette du projet - écran de recherche">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-section">
+                <h2 class="section-title">Résultats et Apprentissages</h2>
+                <p class="project-text">
+                Ce projet m’a permis de développer mes compétences en organisation et en gestion administrative. J’ai appris à anticiper les besoins, gérer les contraintes et coordonner différents éléments pour rendre un projet concret et réalisable. L’expérience m’a également sensibilisé à l’importance de la rigueur et de la méthode dans la gestion de projet.            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 par Noémie MARENEL | Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="../confidentialite.html">Politique de confidentialité</a>
+            </div>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+
+    <!-- Script Lightbox -->
+    <script>
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const closeBtn = document.querySelector(".lightbox .close");
+
+        document.querySelectorAll(".project-gallery img").forEach(img => {
+            img.addEventListener("click", () => {
+                lightbox.style.display = "flex";
+                lightboxImg.src = img.src;
+            });
+        });
+
+        closeBtn.addEventListener("click", () => {
+            lightbox.style.display = "none";
+        });
+
+        lightbox.addEventListener("click", (e) => {
+            if (e.target === lightbox) {
+                lightbox.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>

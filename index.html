@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prénom Nom | Portfolio MMI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lien pour les icônes (Remplacez par votre propre librairie si besoin, ex: Font Awesome) -->
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <a href="#accueil" class="logo">
+            <img src="assets/icons/logo-site 2.png" alt="Logo de votre portfolio">
+        </a> <!-- ou votre nom -->
+
+        <i class='bx bx-menu' id="menu-icon"></i> <!-- Icône menu burger -->
+
+        <nav class="navbar">
+            <a href="#accueil" class="active">Accueil</a>
+            <a href="#projets">Projets</a>
+            <a href="#a-propos">À Propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+        <!-- Section Hero / Accueil -->
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <h1>PORTFOLIO</h1>
+                <div class="tags">
+                    <span class="tag">#Créatif</span>
+                    <span class="tag">#Design</span>
+                </div>
+            </div>
+    
+            <div class="reseaux-sociaux-vertical">
+                <a href="https://youtube.com/@noxaming8237?si=xW6ZgP_DmfdhzVe9" class="social-icon"><i class='bx bxl-youtube' ></i></a>
+                <a href="https://www.instagram.com/noemie_butmmi?igsh=MTcwZTZ0b3drMXF6cw%3D%3D&utm_source=qr" class="social-icon"><i class='bx bxl-instagram-alt' ></i></a>
+                <a href="https://www.linkedin.com/in/no%C3%A9mie-marenel-788407310/" class="social-icon"><i class='bx bxl-linkedin' ></i></a>
+            </div>
+
+            <a href="#a-propos" class="scroll-down">
+                <i class='bx bx-chevron-down'></i>
+            </a>
+        </section>
+
+    <!-- Section Projets -->
+    <section class="projets" id="projets">
+        <h2 class="heading">Mes <span>Projets</span></h2>
+
+        <div class="filtres">
+            <button class="filtre-btn " data-filter=".dev">Développer</button>
+            <button class="filtre-btn" data-filter=".exprimer">Exprimer</button>
+            <button class="filtre-btn" data-filter=".entreprendre">Entreprendre</button>
+            <button class="filtre-btn" data-filter=".concevoir">Concevoir</button>
+            <button class="filtre-btn" data-filter=".comprendre">Comprendre</button>
+            <button class="filtre-btn " data-filter=".autre">Autre</button>
+        </div>
+
+        <div class="projets-grid">
+            <!-- Projet 1 - Développer -->
+            <a href="developpement.html" class="projet-card mix dev">
+                <div class="projet-image">
+                    <img src="assets/image/developpement/acceuil_v2.jpg" alt="Mockup du projet portfolio">
+                </div>
+                <div class="projet-info">
+                    <h3 class="projet-titre">Site Portfolio Personnel</h3>
+                    <div class="projet-logiciels">
+                        <span class="logiciel-tag">HTML5</span>
+                        <span class="logiciel-tag">CSS3</span>
+                        <span class="logiciel-tag">JavaScript</span>
+                        <span class="logiciel-tag">Figma</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Projet 2 - Exprimer -->
+            <a href="exprimer.html" class="projet-card mix exprimer">
+                <div class="projet-image">
+                    <img src="assets/image/exprimer/logo.png" alt="Capture de la campagne publicitaire">
+                </div>
+                <div class="projet-info">
+                    <h3 class="projet-titre">Logo</h3>
+                    <div class="projet-logiciels">
+                        <span class="logiciel-tag">Photoshop</span>
+                        <span class="logiciel-tag">Illustrator</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Projet 3 - Entreprendre -->
+            <a href="entreprendre.html" class="projet-card mix entreprendre">
+                <div class="projet-image">
+                    <img src="assets/image/entreprendre/canada1.jpg" alt="Plateforme e-commerce">
+                </div>
+                <div class="projet-info">
+                    <h3 class="projet-titre">Voyage au Canada</h3>
+                    <div class="projet-logiciels">
+                        <span class="logiciel-tag">google drive</span>
+                        <span class="logiciel-tag">doc</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Projet 4 - Concevoir -->
+            <a href="concevoir.html" class="projet-card mix concevoir">
+                <div class="projet-image">
+                    <img src="assets/image/concevoir/maquette.png" alt="Identité visuelle">
+                </div>
+                <div class="projet-info">
+                    <h3 class="projet-titre">Identité Visuelle</h3>
+                    <div class="projet-logiciels">
+                        <span class="logiciel-tag">figma</span>
+                        <span class="logiciel-tag">Photoshop</span>
+                        <span class="logiciel-tag">doc</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Projet 5 - Comprendre -->
+            <a href="comprendre.html" class="projet-card mix comprendre" >
+                <div class="projet-image">
+                    <img src="assets/image/comprendre/affiche-film-netfix.jpg" alt="Étude UX/UI">
+                </div>
+                <div class="projet-info">
+                    <h3 class="projet-titre">Affiche film</h3>
+                    <div class="projet-logiciels">
+                        <span class="logiciel-tag">photoshop</span>
+                        <span class="logiciel-tag">ChatGPT</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- autre -->
+            <div class="projet-card mix autre">
+                <div class="logiciels-container">
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/affiche iut.jpg" alt="Visuel 1" class="icon-img"></div>
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/affiche-voiture-gtr.jpg" alt="Visuel 2" class="icon-img"></div>
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/bouteil-de-jus-2.jpg" alt="Visuel 3" class="icon-img"></div>
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/hello kitty.jpg" alt="Visuel 4" class="icon-img"></div>
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/Ikea.jpg" alt="Visuel 5" class="icon-img"></div>
+                    <div class="logiciel-item autre-item"><img src="assets/image/autre/roll-up-Marenel-noemie.jpg" alt="Visuel 6" class="icon-img"></div>
+                </div>
+            </div>
+
+            <!-- Lightbox pour les visuels "Autre" -->
+            <div id="lightbox" class="lightbox">
+                <span class="lightbox-close">&times;</span>
+                <img class="lightbox-img" src="" alt="Image agrandie">
+            </div>
+        </div>
+    </section>
+
+  <!-- Section À Propos -->
+<section class="a-propos" id="a-propos">
+    <h2 class="heading">À Propos de <span>Moi</span></h2>
+
+    <div class="a-propos-container">
+        <!-- Image à gauche -->
+        <div class="a-propos-img">
+            <img src="assets/icons/propos.jpg" alt="Photo de moi en train de travailler">
+        </div>
+        
+        <!-- Contenu à droite -->
+        <div class="a-propos-content">
+            <h3>Designer Créative MMI</h3>
+            <p>
+                Designer en formation, je suis fascinée par le pouvoir de la couleur et la manière dont nous percevons le monde numérique. Mon parcours en MMI, et plus spécifiquement le parcours design créatif, est né d'une double envie : comprendre les mécanismes techniques du web et maîtriser les outils pour y insuffler de la créativité et de l'émotion. Je suis convaincue que le design n'est pas une simple décoration, mais un élément essentiel à la fonctionnalité et à l'accessibilité d'un produit.
+            </p>
+            
+            <!-- Bouton sous le paragraphe -->
+           <div class="btn-container">
+                <a href="assets/cv/cv.pdf" class="btn" download>CV</a>
+                <a href="#projets" class="btn">À Propos</a>
+            </div>
+
+        </div>
+        
+        <!-- Compétences en dessous de l'image, à l'horizontal -->
+        <div class="competences-container">
+            <div class="competence-categorie">
+                <h4>Design</h4>
+                <div class="logiciels-container">
+                    <div class="logiciel-item">
+                        <i class='bx bxl-figma'></i>
+                        <div class="tooltip">Figma</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <img src="assets/icons/chatgpt.png" alt="ChatGPT" class="icon-img">
+                        <div class="tooltip">ChatGPT</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <img src="assets/icons/photoshop.png" alt="Photoshop" class="icon-img">
+                        <div class="tooltip">Photoshop</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <img src="assets/icons/illustrator.png" alt="Illustrator" class="icon-img">
+                        <div class="tooltip">Illustrator</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="competence-categorie">
+                <h4>Développement</h4>
+                <div class="logiciels-container">
+                    <div class="logiciel-item">
+                        <i class='bx bxl-html5'></i>
+                        <div class="tooltip">HTML5</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <i class='bx bxl-css3'></i>
+                        <div class="tooltip">CSS3</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <i class='bx bxl-javascript'></i>
+                        <div class="tooltip">JavaScript</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <i class='bx bxl-wordpress'></i>
+                        <div class="tooltip">WordPress</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="competence-categorie">
+                <h4>Audiovisuel</h4>
+                <div class="logiciels-container">
+                    <div class="logiciel-item">
+                        <img src="assets/icons/after-effects.png" alt="After Effects" class="icon-img">
+                        <div class="tooltip">After Effects</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <img src="assets/icons/premiere-pro.png" alt="Premiere Pro" class="icon-img">
+                        <div class="tooltip">Premiere Pro</div>
+                    </div>
+                    <div class="logiciel-item">
+                        <img src="assets/icons/davinci.png" alt="DaVinci Resolve" class="icon-img">
+                        <div class="tooltip">DaVinci Resolve</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Section Contact -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contactez-<span>Moi</span></h2>
+
+        <form action="https://formspree.io/f/xdkadqwb" method="POST">
+            <div class="input-box">
+                <input type="text" name="prenom" placeholder="Prénom" required>
+                <input type="email" name="email" placeholder="Adresse Email" required>
+            </div>
+            <div class="input-box">
+                <input type="text" name="sujet" placeholder="Sujet du message" required>
+            </div>
+            <textarea name="message" cols="30" rows="10" placeholder="Votre message..." required></textarea>
+            <button type="submit" class="btn">Envoyer le message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 par Noémie MARENEL | Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="confidentialite.html">Politique de confidentialité</a>
+            </div>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#accueil"><i class='bx bx-up-arrow-alt' ></i></a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/scrollreveal"></script> <!-- Librairie pour les animations au scroll -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"></script> <!-- Librairie pour le filtrage des projets -->
+    <script src="script.js"></script>
+</body>
+</html>
